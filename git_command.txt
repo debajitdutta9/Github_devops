@@ -48,7 +48,6 @@
   45 git add .\git_command.txt                                                       
   46 git commit -m "Addding more  git command"                                       
   47 clear                                                                                                                                        
-=======
 56 git remote -v                                                                   
   59 git remote -v\                                                                  
   60 git remote -v                                                                   
