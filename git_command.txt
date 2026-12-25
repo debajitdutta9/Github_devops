@@ -50,8 +50,6 @@
   47 clear                                                                                                                                        
 =======
 56 git remote -v                                                                   
-
->>>>>>> 7cfde50 (23:39)
   59 git remote -v\                                                                  
   60 git remote -v                                                                   
   61 git status                                                                      
