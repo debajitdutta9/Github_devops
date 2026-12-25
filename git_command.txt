@@ -40,5 +40,29 @@
   37 git add .\git_command.txt                                                       
   38 git status                                                                      
   39 git commit -m "Add git command"                                                 
-  40 git status      
-  Done
+   40 git status                                                                      
+  41 history                                                                         
+  42 git commit -m "Addding more  git command"                                       
+  43 git status                                                                      
+  44 git commit -m "Addding more  git command"                                       
+  45 git add .\git_command.txt                                                       
+  46 git commit -m "Addding more  git command"                                       
+  47 clear                                                                           
+  48 ls                                                                                     
+  50 git remote -v                                                                   
+  51 git status                                                                      
+  52 git push origin master                                                          
+  53 git remote -v                                                                   
+  56 git remote -v                                                                   
+  59 git remote -v\                                                                  
+  60 git remote -v                                                                   
+  61 git status                                                                      
+  62 git add .                                                                       
+  63 git status                                                                      
+  64 git commit -m "done bro"                                                        
+  65 git push origin                                                                 
+  66 git push origin master                                                          
+  67 cd .\git_lo\                                                                                        
+  69 rmdir -r git_l0                                                                 
+  70 cd ..                                                                           
+  71 ls        
