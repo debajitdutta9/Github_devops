@@ -53,7 +53,12 @@
   51 git status                                                                      
   52 git push origin master                                                          
   53 git remote -v                                                                   
+<<<<<<< HEAD
   56 git remote -v                                                                   
+=======
+56 git remote -v                                                                   
+
+>>>>>>> 7cfde50 (23:39)
   59 git remote -v\                                                                  
   60 git remote -v                                                                   
   61 git status                                                                      
