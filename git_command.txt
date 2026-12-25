@@ -41,3 +41,4 @@
   38 git status                                                                      
   39 git commit -m "Add git command"                                                 
   40 git status      
+  Done
