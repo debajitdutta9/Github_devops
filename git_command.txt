@@ -1,0 +1,36 @@
+ Id CommandLine                                                                     
+  -- -----------                                                                     
+   1 try { . "c:\Users\Debajit Dutta\AppData\Local\Programs\Microsoft VS Code\6616...
+   2 python -u "c:\Users\Debajit Dutta\Desktop\Java\Github_devops\testing.py"        
+   3 ls                                                                              
+   4 ls -h                                                                           
+   5 ls -lrth                                                                        
+   6 ls                                                                              
+   7 rm .\testing.py                                                                 
+   8 ls                                                                              
+   9 git init                                                                        
+  10 dir                                                                             
+  11 dir -a                                                                          
+  12 ls -a                                                                           
+  13 ls                                                                              
+  14 git status                                                                      
+  15 ls                                                                              
+  16 git status                                                                      
+  17 git add                                                                         
+  18 git add .                                                                       
+  19 git status                                                                      
+  20 git status                                                                      
+  21 git add .\denajiy.py                                                            
+  22 git status                                                                      
+  23 git rm --cached .                                                               
+  24 git status                                                                      
+  25 git rm -r  .                                                                    
+  26 git status                                                                      
+  27 git commit -m "added to staged"                                                 
+  28 rm .\denajiy.py                                                                 
+  29 git status                                                                      
+  30 git restore .\denajiy.py                                                        
+  31 git status                                                                      
+  32 git status                                                                      
+  33 ls                                                                              
+  34 clear    
