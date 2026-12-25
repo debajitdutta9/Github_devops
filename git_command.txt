@@ -1,4 +1,5 @@
- Id CommandLine                                                                     
+
+  Id CommandLine                                                                     
   -- -----------                                                                     
    1 try { . "c:\Users\Debajit Dutta\AppData\Local\Programs\Microsoft VS Code\6616...
    2 python -u "c:\Users\Debajit Dutta\Desktop\Java\Github_devops\testing.py"        
@@ -33,4 +34,10 @@
   31 git status                                                                      
   32 git status                                                                      
   33 ls                                                                              
-  34 clear    
+  34 clear                                                                           
+  35 history                                                                         
+  36 git status                                                                      
+  37 git add .\git_command.txt                                                       
+  38 git status                                                                      
+  39 git commit -m "Add git command"                                                 
+  40 git status      
