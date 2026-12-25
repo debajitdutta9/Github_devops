@@ -47,14 +47,7 @@
   44 git commit -m "Addding more  git command"                                       
   45 git add .\git_command.txt                                                       
   46 git commit -m "Addding more  git command"                                       
-  47 clear                                                                           
-  48 ls                                                                                     
-  50 git remote -v                                                                   
-  51 git status                                                                      
-  52 git push origin master                                                          
-  53 git remote -v                                                                   
-<<<<<<< HEAD
-  56 git remote -v                                                                   
+  47 clear                                                                                                                                        
 =======
 56 git remote -v                                                                   
 
